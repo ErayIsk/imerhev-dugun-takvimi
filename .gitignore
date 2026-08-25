@@ -1,0 +1,10 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
+# Firebase Config (iOS config file contains API Keys, ignore for Public repo)
+ImerhevDugunTakvimi/GoogleService-Info.plist
+.firebaserc
